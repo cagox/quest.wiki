@@ -19,9 +19,9 @@ I am going to start moving design docs and the like over here so that they are m
 
 ## Files
 
-1. [Character](./Character.md)
-2. [Rooms](./Rooms.md)
-3. [World](./World.md)
+1. [Character](./Character)
+2. [Rooms](./Rooms)
+3. [World](./World)
 
 ## Road Map
 
