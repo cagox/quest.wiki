@@ -22,6 +22,7 @@ I am going to start moving design docs and the like over here so that they are m
 1. [Character](./Character)
 2. [Rooms](./Rooms)
 3. [World](./World)
+4. [Game](./Game)
 
 ## Road Map
 
