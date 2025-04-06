@@ -14,10 +14,12 @@ As such, this document will currently hold notes on what I plan to do next.
 
 1. Change initializer to take the **world** object as one of its arguments.
 2. create class **Interpreter**
-3. Add stop() method to **World**
+3. Add stop(message) method to **World**
 4. Add exit commands to parser.
 5. Implement looking.
+    - Add exits and contents to Room.status()
 6. Implement movement.
+
 
 
 ## class Interpreter
@@ -38,9 +40,17 @@ class Interpreter:
         self.parse(tokens)
 
     def parser(self, tokens):
-        match token[0]:
-            case "!exit" | ":q":
-                game.stop("Good Bye!")
+        verb = tokens[0]
+        if verb == "!exit" or verb == ":q":
+            game.stop(f"Good Bye! Inovked by {tokens[0]}")
+        if verb[0] == '"':
+            message = " ".join(tokens) 
+            print(f"{self.game.player.name} says {message}\"")
+            return
+        if verb == "say":
+            message = " ".join(tokens[1:])
+            print(f"{self.game.player.name} says \"{message}\"")
+            return
 ```
 
 
