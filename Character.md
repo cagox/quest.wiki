@@ -1,7 +1,6 @@
-# The Character Sheet
-
 [Top](./)
 
+# The Character Sheet
 
 The Character class will be a core component of designing the player character and eventual creatures.
 
