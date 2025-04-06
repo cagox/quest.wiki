@@ -45,11 +45,13 @@ class Interpreter:
             game.stop(f"Good Bye! Inovked by {tokens[0]}")
         if verb[0] == '"':
             message = " ".join(tokens) 
-            print(f"{self.game.player.name} says {message}\"")
+            message = message.strip('"')
+            game.player.say(message)
             return
         if verb == "say":
             message = " ".join(tokens[1:])
-            print(f"{self.game.player.name} says \"{message}\"")
+            message = message.strip('"')
+            game.player.say(message)
             return
 ```
 
