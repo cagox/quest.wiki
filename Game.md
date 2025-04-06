@@ -16,9 +16,10 @@ As such, this document will currently hold notes on what I plan to do next.
 2. create class **Interpreter**
 3. Add stop(message) method to **World**
 4. Add exit commands to parser.
-5. Implement looking.
+5. Add Character.say()
+6. Implement looking.
     - Add exits and contents to Room.status()
-6. Implement movement.
+7. Implement movement.
 
 
 
