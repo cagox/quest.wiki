@@ -33,4 +33,7 @@ The world is a grid of Room objects. Each room object has a "seen" and a visited
 
 As most game maps are created on a grid that includes positive and negative coordinates, our **World** class has code in place to help us map our world grid to the array. For those who might be creating other types of games, the same kind of logic works well in any scenario where you need to plot an array of objects to "the real world."
 
-
+## World Road Map
+1. Implement class World.
+2. Add "World Generation" code to randomly generate a navigable map.
+3. Add World.update() that calls Room.update() on each of the rooms.
