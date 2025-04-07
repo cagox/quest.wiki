@@ -31,10 +31,14 @@ I foresee the following milestones. This may change as the project progresses of
 1. ~~Initial Character implementation~~
 2. ~~Initial room implementation.~~
 3. ~~Initial Game Loop~~ and the ability to look at the room.
-4. The ability to move between two rooms.
+4. ~~The ability to move between two rooms.~~
 5. The World Grid. A map of rooms.
 6. Items, and the ability to look at them and pick them up.
 7. The ability to add challenges or locks on rooms.
 8. More advanced map layout.
 9. Map command or item.
 10. multi-floor maps.
+
+## Future Goals
+
+* Once I have implemented the basic functionality, I may look at implementing verbs on objects, in a similar way to how it is done in [MOO](https://en.wikipedia.org/wiki/MOO). This will necessitate building up a more effective parser, as well as a basic core language for the parser.
