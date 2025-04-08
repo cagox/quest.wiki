@@ -30,7 +30,7 @@ I foresee the following milestones. This may change as the project progresses of
 
 1. ~~Initial Character implementation~~
 2. ~~Initial room implementation.~~
-3. ~~Initial Game Loop~~ and the ability to look at the room.
+3. ~~Initial Game Loop~~ and ~~the ability to look at the room.~~
 4. ~~The ability to move between two rooms.~~
 5. The World Grid. A map of rooms.
 6. Items, and the ability to look at them and pick them up.
