@@ -4,7 +4,7 @@
 from rooms import Room
 
 class World:
-    def __inti__(self, min_x=-5, min_y=-5, max_x=5, max_y=5, seen=False, visited=False):
+    def __inti__(self, min_x=-5, min_y=-5, max_x=5, max_y=5):
         self.min_x = min_x
         self.min_y = min_y
         self.max_x = max_x
