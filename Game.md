@@ -19,7 +19,7 @@ As such, this document will currently hold notes on what I plan to do next.
 5. ~~Add Character.say()~~
 6. Implement looking.
     - ~~Add exits and contents to Room.status() (renamed to Room.look())~~
-    - Implement looking at exits.
+    - ~~Implement looking at exits.~~
 7. ~~Implement movement.~~
 
 
